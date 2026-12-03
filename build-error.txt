@@ -1,1 +1,1 @@
-D:/a/YimMenuV2/YimMenuV2/src/game/hooks/Info/NetworkPlayerManager.cpp:7:13: error: out-of-line definition of 'NetworkPlayerMgrInit' does not match any declaration in namespace 'YimMenu::Hooks::Info'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\yvals_core.h:923:1: error: static assertion failed: error STL1000: Unexpected compiler version, expected Clang 22 or newer.
